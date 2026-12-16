@@ -1,0 +1,8 @@
+name = "muse-demo-7k3p9x"
+main = "Vless_workers_pages/_worker.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+
+
+
